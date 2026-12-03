@@ -1,0 +1,11 @@
+STOCK PORTFOLIO DAILY REPORT
+Investor: king (ID: 1)
+Date: 2026-12-03
+
+Cash balance: $9814.25
+
+SYMBOL         SHARES        AVG BUY   MARKET VALUE
+GOOGL               1 $       185.75 $       185.75
+
+Stock market value: $185.75
+Total account value: $10000.00
